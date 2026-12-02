@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Tasks</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <main>
+        <h1>My Tasks</h1>
+
+        <p>Organize seu dia, uma tarefa por vez.</p>
+
+        <section>
+            <h2>Adicionar tarefa</h2>
+
+            <div class="formulario">
+
+                <input
+                    type="text"
+                    id="task-name"
+                    placeholder="O que você precisa fazer?"
+                >
+
+                <input
+                    type="date"
+                    id="task-date"
+                >
+
+                <select id="task-priority">
+                    <option value="alta">Prioridade alta</option>
+                    <option value="media" selected>Prioridade média</option>
+                    <option value="baixa">Prioridade baixa</option>
+                </select>
+
+                <button class="botao" id="add-task">
+                    Adicionar
+                </button>
+
+            </div>
+        </section>
+
+        <section>
+            <h2>Resumo das tarefas</h2>
+
+            <div class="contadores">
+
+                <div class="contador">
+                    <span id="total-tarefas">0</span>
+                    <p>Total</p>
+                </div>
+
+                <div class="contador">
+                    <span id="tarefas-pendentes">0</span>
+                    <p>Pendentes</p>
+                </div>
+
+                <div class="contador">
+                    <span id="tarefas-concluidas">0</span>
+                    <p>Concluídas</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section>
+            <h2>Minhas tarefas</h2>
+
+            <div class="filtros">
+                <button class="botao-filtro" data-filtro="todas">Todas</button>
+                <button class="botao-filtro" data-filtro="pendentes">Pendentes</button>
+                <button class="botao-filtro" data-filtro="concluidas">Concluídas</button>
+            </div>
+
+            <ul id="task-list"></ul>
+        </section>
+
+    </main>
+
+</body>
+</html>
+
+
+    </main>
+
+</body>
+</html>
