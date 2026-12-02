@@ -1,0 +1,188 @@
+body {
+    background-color: #14263D;
+    color: #FAF9F6;
+    font-family: "Nunito", sans-serif;
+}
+
+main {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 0 16px;
+}
+
+h1 {
+    color: #E9A6C7;
+}
+
+section {
+    margin-top: 30px;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    align-items: center;
+}
+
+#task-name {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+}
+
+#task-date {
+    padding: 11px;
+    border-radius: 8px;
+    border: none;
+}
+
+.botao {
+    background-color: #E9A6C7;
+    color: #14263D;
+    font-size: 16px;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.botao:hover {
+    background-color: #F4C4DB;
+}
+
+.item-tarefa {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    background-color: #243B55;
+    padding: 14px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+.item-tarefa span {
+    cursor: pointer;
+}
+
+.item-tarefa .prazo {
+    color: #E9A6C7;
+    font-size: 12px;
+    cursor: default;
+}
+
+.concluida {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+
+.item-tarefa button {
+    background-color: #E9A6C7;
+    color: #14263D;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+input,
+button {
+    font-family: inherit;
+}
+
+/* Seletor de prioridade */
+#task-priority {
+    padding: 11px;
+    border-radius: 8px;
+    border: none;
+    font-family: inherit;
+}
+
+/* Aparência das prioridades */
+.item-tarefa .prioridade {
+    font-size: 12px;
+    font-weight: 800;
+    cursor: default;
+}
+
+.item-tarefa .prioridade.alta {
+    color: #FF9AAB;
+}
+
+.item-tarefa .prioridade.media {
+    color: #F2D28A;
+}
+
+.item-tarefa .prioridade.baixa {
+    color: #A8DFC1;
+}
+
+.filtros {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.botao-filtro {
+    background-color: #243B55;
+    color: #FAF9F6;
+    border: 1px solid #E9A6C7;
+    border-radius: 8px;
+    padding: 10px 16px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.botao-filtro:hover {
+    background-color: #E9A6C7;
+    color: #14263D;
+}
+
+.botao-filtro.ativo {
+    background-color: #E9A6C7;
+    color: #14263D;
+    font-weight: 800;
+}
+
+/* Contadores */
+.contadores {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.contador {
+    background-color: #243B55;
+    padding: 18px 12px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.contador span {
+    color: #E9A6C7;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.contador p {
+    margin: 5px 0 0;
+    font-size: 14px;
+}
+
+/* Adaptação para telas pequenas */
+@media (max-width: 500px) {
+    .formulario {
+        flex-wrap: wrap;
+    }
+
+    .contadores {
+        gap: 8px;
+    }
+
+    .contador {
+        padding: 12px 6px;
+    }
+}
